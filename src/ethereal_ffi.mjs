@@ -53,7 +53,7 @@ function draw(timestamp, starting_timestamp, ctx, drawWith) {
 	const timeElapsed = step - lastFpsTimestamp;
 	if (timeElapsed >= 1) {
 		const fps = framesDrawn.length / timeElapsed;
-		console.log(`Running at ${fps.toFixed(2)} FPS`);
+		// console.log(`Running at ${fps.toFixed(2)} FPS`);
 		lastFpsTimestamp = step;
 		framesDrawn = [];
 	}
